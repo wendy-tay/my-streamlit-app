@@ -17,14 +17,7 @@ def load_data(path):
 
 df = load_data(DATA_PATH)
 
-
-
-
 df = pd.read_csv(DATA_PATH)
-
-
-
-
 
 filtered_df = df.copy()
 
